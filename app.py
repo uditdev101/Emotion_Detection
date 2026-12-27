@@ -3,6 +3,9 @@ import html
 import joblib
 import streamlit as st
 from preprocessing import clean_text
+import nltk
+nltk.download("punkt_tab", quiet=True)
+nltk.download("stopwords", quiet=True)
 
 st.set_page_config(
     page_title="Text Emotion Detection",
