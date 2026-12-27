@@ -1,4 +1,5 @@
 # Text Emotion Detection
+
 A machine learning-based NLP project that predicts the emotion expressed in a given text.
 
 The model classifies text into six emotion categories:
@@ -50,7 +51,7 @@ The best hyperparameter was `C = 10`, selected using macro F1-score as the GridS
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/uditdev101/Emotion_Detection.git
 cd Emotion_Detection
 ```
 
@@ -94,3 +95,7 @@ Emotion_Detection/
 ├── README.md
 └── .gitignore
 ```
+
+## Live Demo
+
+Try the application here: [Text Emotion Detection](https://emotiondetection-tpvaxpxnbzwjffvepajsd6.streamlit.app/)
